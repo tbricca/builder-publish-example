@@ -12,17 +12,17 @@ export default async function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  const headerContent = await builder
-    .get("header-links", { fields: "data" })
-    .toPromise();
-  const bannerContent = await builder.get("banner").toPromise();
+  // const headerContent = await builder
+  //   .get("header-links", { fields: "data" })
+  //   .toPromise();
+  // const bannerContent = await builder.get("banner").toPromise();
   return (
     <html lang="en">
       <body>
         <QueryProvider>
           <main>
-            {bannerContent && <RenderBuilderContent model="banner" content={bannerContent} />}
-            <Header content={headerContent} />
+            {/* {bannerContent && <RenderBuilderContent model="banner" content={bannerContent} />} */}
+            {/* <Header content={headerContent} /> */}
             <div className="container">{children}</div>
           </main>
         </QueryProvider>
